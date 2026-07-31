@@ -1,0 +1,1 @@
+import{Radio}from"lucide-react";import Link from"next/link";export default function NotFound(){return <main className="legal-page"><Link className="brand" href="/"><Radio size={18}/><strong>SHOREMETRIC</strong></Link><p className="micro">GRID RESPONSE / 404</p><h1>No signal at this coordinate.</h1><p><Link href="/">Return to the active forecast console.</Link></p></main>}

@@ -1,0 +1,1 @@
+import type{MetadataRoute}from"next";export const dynamic="force-static";export default function manifest():MetadataRoute.Manifest{return{name:"Shoremetric",short_name:"Shoremetric",description:"Coastal operating-window intelligence",start_url:"/",display:"standalone",background_color:"#080c0f",theme_color:"#080c0f",icons:[{src:"/icon.svg",sizes:"any",type:"image/svg+xml"}]}}
